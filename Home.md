@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Goaway-1/Action-Camera-Manager-Plugin/master/Image/Cover.png" height="350" title="Cover">
+<img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/Cover.png" height="350" title="Cover">
 
 ※ This plugin is being built on Unreal Engine 4.27 ~ 5.4
 
@@ -16,12 +16,12 @@ Since I am a student preparing to get a job, it is difficult to update frequentl
 # How to set
 
 ## __1. Activate the plugin__
- <img src="https://raw.githubusercontent.com/Goaway-1/Action-Camera-Manager-Plugin/master/Image/AblePlugin.png" height="220" title="AblePlugin">
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/AblePlugin.png" height="220" title="AblePlugin">
  
  - Activate ActionCameraManager in Edit/Plugin and proceed with reboot.
 
 ## __2. Create CameraManager__
- <img src="https://raw.githubusercontent.com/Goaway-1/Action-Camera-Manager-Plugin/master/Image/CreateCameraManager.png" height="450" title="CreateCameraManager">
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/CreateCameraManager.png" height="450" title="CreateCameraManager">
 
  - Create the CameraManager class as a Blueprint, and select the option in Details/Setting. Here, you can adjust the height/type/distance of the camera, and each description is as follows.
 
@@ -36,12 +36,12 @@ Since I am a student preparing to get a job, it is difficult to update frequentl
  - Place the blueprint you created in the world.
 
 ## __3. Character settings__
- <img src="https://raw.githubusercontent.com/Goaway-1/Action-Camera-Manager-Plugin/master/Image/SetPlayerCameraManager.png" height="150" title="SetPlayerCameraManager">
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/SetPlayerCameraManager.png" height="150" title="SetPlayerCameraManager">
  
  - Just add the PlayerCameraManager(ActorComponent) to your existing character!
 
 ## __4. Run screen__
- <img src="https://raw.githubusercontent.com/Goaway-1/Action-Camera-Manager-Plugin/master/Image/Working.gif" height="400" title="Working">
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/Working.gif" height="400" title="Working">
 
  __Condition__ : 
   - Multiplayer Option/Number of Players : 2
