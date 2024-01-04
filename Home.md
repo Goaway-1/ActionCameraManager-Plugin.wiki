@@ -45,4 +45,4 @@ Since I am a student preparing to get a job, it is difficult to update frequentl
 
  __Condition__ : 
   - Multiplayer Option/Number of Players : 2
-  - Net Mode : Play as Liten Server (Standalone is possable too)
+  - Net Mode : Play as Liten Server, Dedicated Server (Standalone is possable too)
