@@ -47,10 +47,10 @@ Since I am a student preparing to get a job, it is difficult to update frequentl
   - Multiplayer Option/Number of Players : 2
   - Net Mode : Play as Liten Server, Dedicated Server (Standalone is possable too)
 
-# How to set
- <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/SwitchFunction.png" height="150" title="SwitchFunction">
+# Switching Camera
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/SwitchFunction.png" height="300" title="SwitchFunction">
 
 The plug-in now provides the ability to switch cameras. (ACMCamera and Camera attached to the character) You can call and use 'Switch View Target', a function provided by ACMComponent. 'Blend Time' allows you to specify the transition time.
 
 ## __Run screen__
- <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/SwitchAction.gif" height="150" title="SwitchAction">
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/SwitchAction.gif" height="500" title="SwitchAction">
