@@ -53,4 +53,6 @@ Since I am a student preparing to get a job, it is difficult to update frequentl
 The plug-in now provides the ability to switch cameras. (ACMCamera and Camera attached to the character) You can call and use 'Switch View Target', a function provided by ACMComponent. 'Blend Time' allows you to specify the transition time.
 
 ## __Run screen__
- <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/SwitchAction.gif" height="500" title="SwitchAction">
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/SwitchAction.gif" height="450" title="SwitchAction">
+
+Successfully switched cameras!! :)
