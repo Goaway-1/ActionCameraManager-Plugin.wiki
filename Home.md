@@ -25,12 +25,7 @@ Since I am a student preparing to get a job, it is difficult to update frequentl
 
  - Create the ACMMainCamera class as a Blueprint, and select the option in Details/Setting. Here, you can adjust the height/type/distance of the camera, and each description is as follows.
 
- |Value|Content|
- |:--:|--|
- |Camera Type|Set the camera operation method (ex : 3D,2D,2D_Fix)|
- |Height|Set the camera height.|
- |Spring Arm Distance|Set the minimum and maximum length of Spring Arm.|
- |Spring Arm Rotation|Set the minimum and maximum rotation rate of the spring arm.|
+ <img src="https://raw.githubusercontent.com/Goaway-1/ActionCameraManager-Plugin/master/Image/CameraManager_Setting.png" height="450" title="CameraManager_Setting">
 
  - There are three modes you can choose from here. "3D" mode used in the same format as the Naruto Ultimate Storm, "2D" mode used in the same format as the Tekken, and "2D_Fix" mode used in the same format as the (old) Tekken. 
  - Place the blueprint you created in the world.
